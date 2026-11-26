@@ -12,10 +12,13 @@ tavily-python>=0.3.0
 
 # Web scraping
 beautifulsoup4>=4.12.0 
-readability-1xml
-trafilatura r
-equests>=2.31.0
-1xm1>=5.0.0
+readability-lxml>=0.0.1
+trafilatura
+requests>=2.31.0
+lxml>=5.0.0
 
 # Environment Variables
 python-dotenv>= 1.0.0
+
+# Logging / debugging (optional but recommendaed)
+rich>=13.7.0
